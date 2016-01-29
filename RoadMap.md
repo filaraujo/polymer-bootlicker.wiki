@@ -1,4 +1,3 @@
-# Feature Roadmap
  - Code Quality
   - [x] Lint
   - [x] Code style
