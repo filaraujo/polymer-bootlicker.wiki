@@ -23,6 +23,6 @@
   - [ ] HTML - Error when paths.components not defined
  - Nice to Haves
   - [ ] Optimize redundant file copying (components)
-  - [ ] Explore how to make this a package, not boilerplate
+  - [x] Explore how to make this a package, not boilerplate
  - Dotfiles
   - [ ] Provide Eslint default but allow user to override
